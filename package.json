@@ -1,0 +1,29 @@
+{
+  "name": "@shinpr/undrift",
+  "version": "0.1.0",
+  "description": "Instructions and an optional auditor for Codex to keep agents focused on the user's original goal.",
+  "license": "MIT",
+  "author": "Shinsuke Kagawa",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shinpr/undrift.git"
+  },
+  "type": "module",
+  "bin": {
+    "undrift": "bin/cli.js"
+  },
+  "files": ["bin/", "assets/"],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check bin/cli.js && node --check test/cli.test.js"
+  },
+  "dependencies": {
+    "smol-toml": "1.9.1"
+  }
+}
