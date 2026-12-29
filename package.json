@@ -1,6 +1,6 @@
 {
   "name": "@shinpr/undrift",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Instructions and an optional auditor for Codex to keep agents focused on the user's original goal.",
   "license": "MIT",
   "author": "Shinsuke Kagawa",
